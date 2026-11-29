@@ -82,3 +82,21 @@ body {
     ),
     #17151d !important;
 }
+html,
+body,
+#root {
+  background: #17151d !important;
+  color: #f5f0f8 !important;
+}
+
+body {
+  min-height: 100vh;
+}
+
+#root,
+main,
+section,
+.app,
+.container {
+  background-color: #17151d;
+}
