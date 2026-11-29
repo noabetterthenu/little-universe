@@ -100,3 +100,25 @@ section,
 .container {
   background-color: #17151d;
 }
+html,
+body {
+  background: #0b0b10 !important;
+  min-height: 100%;
+}
+
+body {
+  background-color: #0b0b10 !important;
+}
+
+#root {
+  background: #0b0b10 !important;
+  min-height: 100vh;
+}
+
+body::before {
+  background: none !important;
+}
+
+body::after {
+  background: none !important;
+}
