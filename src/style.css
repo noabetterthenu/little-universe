@@ -122,3 +122,86 @@ body::before {
 body::after {
   background: none !important;
 }
+/* DARK ROMANTIC THEME */
+
+.app {
+  background:
+    radial-gradient(
+      ellipse at 50% 35%,
+      #19141e 0%,
+      #100e15 45%,
+      #09090c 100%
+    ) !important;
+}
+
+/* Dark background around the universe */
+
+.space-scene {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #211725 0%,
+      #17121d 55%,
+      #100e15 100%
+    ) !important;
+}
+
+/* Ambient glow */
+
+.ambient-one {
+  background: #a63d68 !important;
+  opacity: 0.12 !important;
+}
+
+.ambient-two {
+  background: #7045a0 !important;
+  opacity: 0.12 !important;
+}
+
+/* Message cards */
+
+.message-card {
+  background: #19151e !important;
+  border-color: #352532 !important;
+  box-shadow: 0 14px 45px #00000055 !important;
+}
+
+/* Final surprise window */
+
+.final-modal {
+  background: #19151e !important;
+  border-color: #352532 !important;
+  box-shadow: 0 25px 80px #00000088 !important;
+}
+
+.modal-backdrop {
+  background: #050408bb !important;
+}
+
+/* Text */
+
+h1,
+h2 {
+  color: #f0dce8 !important;
+}
+
+.intro-copy,
+.universe-heading > p:last-child,
+.message-card > p:not(.card-kicker),
+.final-text {
+  color: #c0a9ba !important;
+}
+
+/* Progress bar */
+
+.progress-track {
+  background: #352532 !important;
+}
+
+.progress-track i {
+  background: linear-gradient(
+    90deg,
+    #d38eaa,
+    #9369b5
+  ) !important;
+}
